@@ -1,0 +1,14 @@
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\bin\Debug\net8.0\AplikacjaKonsoli4.exe
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\bin\Debug\net8.0\AplikacjaKonsoli4.deps.json
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\bin\Debug\net8.0\AplikacjaKonsoli4.runtimeconfig.json
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\bin\Debug\net8.0\AplikacjaKonsoli4.dll
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\bin\Debug\net8.0\AplikacjaKonsoli4.pdb
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\obj\Debug\net8.0\AplikacjaKonsoli4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\obj\Debug\net8.0\AplikacjaKonsoli4.AssemblyInfoInputs.cache
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\obj\Debug\net8.0\AplikacjaKonsoli4.AssemblyInfo.cs
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\obj\Debug\net8.0\AplikacjaKonsoli4.csproj.CoreCompileInputs.cache
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\obj\Debug\net8.0\AplikacjaKonsoli4.dll
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\obj\Debug\net8.0\refint\AplikacjaKonsoli4.dll
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\obj\Debug\net8.0\AplikacjaKonsoli4.pdb
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\obj\Debug\net8.0\AplikacjaKonsoli4.genruntimeconfig.cache
+C:\Users\lucja\source\repos\INF04\Szyfr_Cezara_Konsolowa-master\AplikacjaKonsoli4\obj\Debug\net8.0\ref\AplikacjaKonsoli4.dll
