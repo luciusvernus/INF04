@@ -1,1 +1,1 @@
-# INF04
+# Egzaminy INF04
