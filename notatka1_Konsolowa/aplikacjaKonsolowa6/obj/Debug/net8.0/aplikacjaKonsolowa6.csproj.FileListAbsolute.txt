@@ -1,0 +1,14 @@
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\bin\Debug\net8.0\aplikacjaKonsolowa6.exe
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\bin\Debug\net8.0\aplikacjaKonsolowa6.deps.json
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\bin\Debug\net8.0\aplikacjaKonsolowa6.runtimeconfig.json
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\bin\Debug\net8.0\aplikacjaKonsolowa6.dll
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\bin\Debug\net8.0\aplikacjaKonsolowa6.pdb
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\obj\Debug\net8.0\aplikacjaKonsolowa6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\obj\Debug\net8.0\aplikacjaKonsolowa6.AssemblyInfoInputs.cache
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\obj\Debug\net8.0\aplikacjaKonsolowa6.AssemblyInfo.cs
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\obj\Debug\net8.0\aplikacjaKonsolowa6.csproj.CoreCompileInputs.cache
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\obj\Debug\net8.0\aplikacjaKonsolowa6.dll
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\obj\Debug\net8.0\refint\aplikacjaKonsolowa6.dll
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\obj\Debug\net8.0\aplikacjaKonsolowa6.pdb
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\obj\Debug\net8.0\aplikacjaKonsolowa6.genruntimeconfig.cache
+C:\Users\lucja\source\repos\INF04\notatka1_Konsolowa-master\aplikacjaKonsolowa6\obj\Debug\net8.0\ref\aplikacjaKonsolowa6.dll
