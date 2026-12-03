@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AplikacjaDekstopowa4/1.0.0": {
+        "runtime": {
+          "AplikacjaDekstopowa4.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AplikacjaDekstopowa4/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
