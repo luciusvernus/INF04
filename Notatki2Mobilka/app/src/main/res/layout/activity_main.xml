@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/alice_blue"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- Napis nagłówkowy "Notatki" -->
+    <TextView
+        android:id="@+id/textViewHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/notes_header"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/medium_blue"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Widok listy do wyświetlania notatek -->
+    <ListView
+        android:id="@+id/listViewNotes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#CCCCCC"
+        android:dividerHeight="1dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Napis "Dodanie notatki" -->
+    <TextView
+        android:id="@+id/textViewAddHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/add_note_header"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/medium_blue"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Etykieta dla tytułu -->
+    <TextView
+        android:id="@+id/textViewTitleLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/note_title_label"
+        android:textSize="16sp"
+        android:textColor="#333333" />
+
+    <!-- Pole tekstowe dla tytułu -->
+    <EditText
+        android:id="@+id/editTextTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/note_title_hint"
+        android:inputType="text"
+        android:importantForAutofill="no"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Etykieta dla treści -->
+    <TextView
+        android:id="@+id/textViewContentLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/note_content_label"
+        android:textSize="16sp"
+        android:textColor="#333333" />
+
+    <!-- Pole tekstowe dla treści -->
+    <EditText
+        android:id="@+id/editTextContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/note_content_hint"
+        android:inputType="textMultiLine"
+        android:minLines="2"
+        android:importantForAutofill="no"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Przycisk "DODAJ" -->
+    <Button
+        android:id="@+id/buttonAdd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/add_button"
+        android:textColor="@color/medium_blue"
+        app:strokeColor="@color/medium_blue"
+        style="?attr/materialButtonOutlinedStyle" />
+
+</LinearLayout>
