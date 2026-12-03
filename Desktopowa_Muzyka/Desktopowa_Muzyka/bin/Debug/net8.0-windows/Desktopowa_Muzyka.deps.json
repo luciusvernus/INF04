@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Desktopowa_Muzyka/1.0.0": {
+        "runtime": {
+          "Desktopowa_Muzyka.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Desktopowa_Muzyka/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
